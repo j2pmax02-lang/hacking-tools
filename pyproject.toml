@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hacking-tools"
+version = "0.1.0"
+description = "Local-first defensive log and secret analysis tools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+
+[project.scripts]
+hacking-tools = "hacking_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+cd /workspaces/hacking-tools
+PYTHONPATH=src python -m hacking_tools --help
+``
+cd /workspaces/hacking-tools
+PYTHONPATH=src python -m hacking_tools --help
+``
